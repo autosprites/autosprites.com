@@ -1,1 +1,1 @@
-# autosprites.com
+https://autosprites.com
